@@ -189,5 +189,3 @@ Entity offsets not named by CodeLib come from the LCE decompilation's field orde
 | `memoryInitialize()` | took all of MEM1 + bucket | disabled |
 | `operator new` | always game allocator | game allocator only while Minecraft runs; plugin blocks are tagged |
 | Entry | `0x02F37154 = b _onStart` | `GX2SwapScanBuffers` hook, 60 frames after start |
-
-Untested on hardware: expect some modules to need fixes.
