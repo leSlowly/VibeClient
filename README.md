@@ -85,7 +85,7 @@ While the menu is open the game gets no input. Settings are saved when the menu 
 | | Config | save now / reset all |
 | | HUD | watermark, module list, coordinates, direction |
 
-Not in this client: modules that need game functions CodeLib doesn't have addresses for (Reach, Xray, Freecam, Nametags, Timer, NoSlow, AutoTotem, ...), PvP-meta modules that don't exist on LCE (crystals, anchors, holes), and chat spam/automation aimed at other players.
+
 
 ## v0.6: code-list patches, DebugSettings, MenuTint, Kits
 
@@ -123,17 +123,6 @@ The creative lists are built once at boot (`UIScene_CreativeMenu::staticCtor` fr
 
 DebugStick > Item can be set to "4J Debug Item" so the debug stick works on that item instead of a stick.
 
-## DebugStick (v0.4)
-
-Java's Debug Stick, built on the game's own block state code (World > DebugStick, your own world):
-
-| Holding a stick | |
-|---|---|
-| Hit a block | select the next property (`Selected "facing" (north)`) |
-| Use on a block | cycle the selected value (`"facing" set to east`) |
-| Sneak + use | cycle backwards; also needed for doors, trapdoors, levers (normal use opens them, like Java) |
-
-Blocks are set without neighbour updates (flag 2), so the state stays exactly as set. "Everyone" lets other players in your world use it too.
 
 | Game function | Address |
 |---|---|
