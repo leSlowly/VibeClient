@@ -1,0 +1,11 @@
+# Personal data — never publish
+src/client/whitelist.h
+src/client/blocklist.h
+
+# Build artifacts
+VibeClient.zip
+*.wps
+*.o
+*.elf
+*.a
+build/
