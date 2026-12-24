@@ -1,6 +1,6 @@
 # VibeClient
 
-Client for Minecraft: Wii U Edition on a real Wii U (Aroma plugin), built on CodeLib by david.xf (https://github.com/David-xF/CodeLib), ported from Cemu.
+Client for Minecraft: Wii U Edition on a real Wii U (Aroma plugin),
 
 ## Build
 
